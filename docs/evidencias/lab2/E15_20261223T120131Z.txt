@@ -1,0 +1,7 @@
+== EVIDENCIA E15 · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/evidencia-e15 · commit=0fdb512 · hora=2026-12-23T12:01:31Z
+== QUÉ DEMUESTRA: Release v1.0.0 con notas y paquete de evidencias
+== ORDEN: gh release view v1.0.0 --json tagName,url,assets
+
+{"assets":[{"apiUrl":"https://api.github.com/repos/AlfonsoAlcarazN/reservasalud/releases/assets/927781894","contentType":"application/x-gtar","createdAt":"2026-12-23T12:01:29Z","downloadCount":0,"id":"RA_kwDOWR6fmM43TNQG","label":"","name":"evidencias-lab2-E001.tar.gz","size":10449,"state":"uploaded","updatedAt":"2026-12-23T12:01:30Z","url":"https://github.com/AlfonsoAlcarazN/reservasalud/releases/download/v1.0.0/evidencias-lab2-E001.tar.gz"},{"apiUrl":"https://api.github.com/repos/AlfonsoAlcarazN/reservasalud/releases/assets/927781897","contentType":"application/octet-stream","createdAt":"2026-12-23T12:01:29Z","downloadCount":0,"id":"RA_kwDOWR6fmM43TNQJ","label":"","name":"evidencias-lab2-E001.tar.gz.sha256","size":94,"state":"uploaded","updatedAt":"2026-12-23T12:01:30Z","url":"https://github.com/AlfonsoAlcarazN/reservasalud/releases/download/v1.0.0/evidencias-lab2-E001.tar.gz.sha256"}],"tagName":"v1.0.0","url":"https://github.com/AlfonsoAlcarazN/reservasalud/releases/tag/v1.0.0"}
+
+== CÓDIGO DE SALIDA: 0
