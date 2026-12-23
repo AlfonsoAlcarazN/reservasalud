@@ -24,3 +24,4 @@
 | E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261223T114125Z.txt](E14a_20261223T114125Z.txt) | `8467afe` | [PR #27 · Run #51323282257](https://github.com/AlfonsoAlcarazN/reservasalud/actions/runs/51323282257) |
 | E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261223T114254Z.txt](E14b_20261223T114254Z.txt) | `ad032b6` | [PR #28](https://github.com/AlfonsoAlcarazN/reservasalud/pull/28) |
 | E14c | G3: estado del PR sin aprobación | [E14c_20261223T114255Z.txt](E14c_20261223T114255Z.txt) | `ad032b6` | [PR #28](https://github.com/AlfonsoAlcarazN/reservasalud/pull/28) |
+| E15 | Release v1.0.0 con notas y paquete de evidencias | [E15_20261223T120131Z.txt](E15_20261223T120131Z.txt) | `0fdb512` | [Release v1.0.0](https://github.com/AlfonsoAlcarazN/reservasalud/releases/tag/v1.0.0) |
