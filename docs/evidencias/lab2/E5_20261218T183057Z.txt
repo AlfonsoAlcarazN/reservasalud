@@ -1,0 +1,26 @@
+== EVIDENCIA E5 · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/plan-acs-cierre-lab2 · commit=b475f20 · hora=2026-12-18T18:30:57Z
+== QUÉ DEMUESTRA: Hotspots y bus factor del historial; V(G) con Ruff
+== ORDEN: bash -c git log --format= --name-only | grep -v '^$' | sort | uniq -c | sort -rn | head -8; git shortlog -sn HEAD -- src/citas_api/servicio_citas.py; ruff check src --select C901 --config 'lint.mccabe.max-complexity=1' --output-format concise
+
+     12 src/citas_api/servicio_citas.py
+      4 src/citas_api/main.py
+      3 requirements.txt
+      3 requirements.in
+      2 pyproject.toml
+      2 docs/quality/PLAN-ACS.md
+      1 tests/unit/test_casos_de_uso.py
+      1 tests/unit/test_api.py
+     8	Marta Ruiz
+     2	AlfonsoAlcarazN
+     2	Óscar Lema
+src/citas_api/adaptadores/repositorio_sql.py:52:9: C901 `crear_esquema` is too complex (3 > 1)
+src/citas_api/adaptadores/repositorio_sql.py:126:9: C901 `historial` is too complex (2 > 1)
+src/citas_api/api/app.py:44:5: C901 `_cita_json` is too complex (2 > 1)
+src/citas_api/aplicacion/citas.py:15:9: C901 `__call__` is too complex (3 > 1)
+src/citas_api/aplicacion/citas.py:41:9: C901 `__call__` is too complex (2 > 1)
+src/citas_api/dominio/modelos.py:37:5: C901 `normalizar_telefono` is too complex (2 > 1)
+src/citas_api/dominio/modelos.py:44:5: C901 `validar_solicitud` is too complex (8 > 1)
+src/citas_api/dominio/modelos.py:71:5: C901 `comprobar_cancelable` is too complex (4 > 1)
+Found 8 errors.
+
+== CÓDIGO DE SALIDA: 1

@@ -1,0 +1,15 @@
+== EVIDENCIA E9 · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/plan-acs-cierre-lab2 · commit=b475f20 · hora=2026-12-18T18:31:02Z
+== QUÉ DEMUESTRA: Refactorización por pasos y caracterización en verde sin el servicio heredado
+== ORDEN: bash -c git log --oneline -n 6; ls src/citas_api/servicio_citas.py 2>&1; pytest -m caracterizacion -q
+
+b475f20 ci: gates G0, G1 y G2 del plan de ACS (#23)
+41bcb56 build: contratos de arquitectura con import-linter (#21)
+8040f75 test: pruebas unitarias con dobles (#19)
+a3800ba refactor: citas-api con puertos y adaptadores (#17)
+021274e docs: revisión estructural y auditoría de la revisión con IA (#14)
+0134c54 fix(seguridad): consulta parametrizada en el historial de pacientes (#12)
+ls: cannot access 'src/citas_api/servicio_citas.py': No such file or directory
+...............................                                          [100%]
+31 passed, 11 deselected in 2.20s
+
+== CÓDIGO DE SALIDA: 0

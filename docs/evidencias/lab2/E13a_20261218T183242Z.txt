@@ -1,0 +1,38 @@
+== EVIDENCIA E13a · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/plan-acs-cierre-lab2 · commit=b475f20 · hora=2026-12-18T18:32:42Z
+== QUÉ DEMUESTRA: G1 en rojo: Trivy bloquea la CVE de python-multipart
+== ORDEN: bash -c gh run view 49538514269; echo; gh api repos/AlfonsoAlcarazN/reservasalud/actions/jobs/152521152584/logs 2>/dev/null | grep -E "CVE-|Total:|python-multipart" | head -n 15; exit 1
+
+
+X ci/gates-g0-g2 Calidad #23 · 49538514269
+Triggered via pull_request about 3 days ago
+
+JOBS
+✓ G1 · SAST (Semgrep) in 24s (ID 152521152201)
+✓ G1 · Build, estilo, arquitectura y pruebas in 38s (ID 152521152554)
+X G1 · SCA (Trivy) in 18s (ID 152521152584)
+  ✓ Set up job
+  ✓ Descargar el código
+  X Buscar vulnerabilidades altas y críticas en las dependencias
+  ✓ Post Buscar vulnerabilidades altas y críticas en las dependencias
+  ✓ Post Descargar el código
+  ✓ Complete job
+✓ G2 · SonarQube Cloud (Sonar way) in 1m17s (ID 152521589816)
+
+ANNOTATIONS
+X Process completed with exit code 1.
+G1 · SCA (Trivy): .github#352
+
+
+ARTIFACTS
+cobertura
+
+To see what failed, try: gh run view 49538514269 --log-failed
+View this run on GitHub: https://github.com/AlfonsoAlcarazN/reservasalud/actions/runs/49538514269
+
+2026-12-15T12:20:27.6429633Z Total: 4 (HIGH: 4, CRITICAL: 0)
+2026-12-15T12:20:27.6432018Z │ python-multipart │ CVE-2024-53981 │ HIGH     │ fixed  │ 0.0.17            │ 0.0.18        │ python-multipart: python-multipart has a DoS via deformation │
+2026-12-15T12:20:27.6434287Z │                  │ CVE-2026-24486 │          │        │                   │ 0.0.22        │ python-multipart: Python-Multipart: Arbitrary file write via │
+2026-12-15T12:20:27.6436358Z │                  │ CVE-2026-42561 │          │        │                   │ 0.0.27        │ python-multipart: python-multipart: Denial of Service via    │
+2026-12-15T12:20:27.6439471Z │                  │ CVE-2026-53539 │          │        │                   │ 0.0.30        │ python-multipart: Python-Multipart: Denial of Service via    │
+
+== CÓDIGO DE SALIDA: 1

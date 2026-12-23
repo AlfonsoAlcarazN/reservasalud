@@ -1,0 +1,18 @@
+== EVIDENCIA E10a · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/plan-acs-cierre-lab2 · commit=b475f20 · hora=2026-12-18T18:31:04Z
+== QUÉ DEMUESTRA: Medición: cinco ejecuciones de cada suite
+== ORDEN: bash scripts/medir_suites.sh
+
+31 passed, 11 deselected in 2.12s
+31 passed, 11 deselected in 2.12s
+31 passed, 11 deselected in 2.25s
+31 passed, 11 deselected in 2.13s
+31 passed, 11 deselected in 2.16s
+11 passed, 31 deselected in 0.28s
+11 passed, 31 deselected in 0.28s
+11 passed, 31 deselected in 0.28s
+11 passed, 31 deselected in 0.28s
+11 passed, 31 deselected in 0.28s
+car 31 pruebas · media 1.872 s · 60.4 ms/prueba
+uni 11 pruebas · media 0.011 s · 1.0 ms/prueba
+
+== CÓDIGO DE SALIDA: 0
