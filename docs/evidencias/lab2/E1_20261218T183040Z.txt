@@ -1,0 +1,11 @@
+== EVIDENCIA E1 · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/plan-acs-cierre-lab2 · commit=b475f20 · hora=2026-12-18T18:30:40Z
+== QUÉ DEMUESTRA: Versiones del equipo
+== ORDEN: bash -c python3 --version; git --version; docker --version; docker compose version; make --version | head -1
+
+Python 3.12.3
+git version 2.43.0
+Docker version 29.10.1, build c48360f
+Docker Compose version v5.8.1
+GNU Make 4.3
+
+== CÓDIGO DE SALIDA: 0

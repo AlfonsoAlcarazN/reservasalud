@@ -70,10 +70,10 @@ Seguimos una pirámide de pruebas:
 
 | Gate | Criterio | Umbral | Acción | Responsable | Evidencia | Estado |
 |---|---|---|---|---|---|---|
-| **G0** | Estilo, secretos y arquitectura al hacer commit | `0` errores Ruff, `0` secretos Gitleaks, `0` contratos rotos | **Hard** | Autor | `pre-commit` (E12a, E12b) | En implantación (Lab 2) |
-| **G1** | Build, pruebas, arquitectura, SAST y SCA en PR | `0` fallos pytest, `0` errores Semgrep, `0` CVE altas/críticas con fix | **Hard** | CI (GitHub Actions) | Checks `G1` en PR (E13, E14a) | En implantación (Lab 2) |
-| **G2** | Calidad del código nuevo | Quality gate «Sonar way» ($\ge 80\,\%$ cobertura, `0` issues nuevos) | **Hard** | CI + SonarQube Cloud | Check `G2` en PR | En implantación (Lab 2) |
-| **G3** | Revisión por pares | $\ge 1$ aprobación de CODEOWNERS y hilos resueltos | **Hard** | Revisor (`@sgtoartilleria`) | Revisión en PR (E14b, E14c) | En implantación (Lab 2) |
+| **G0** | Estilo, secretos y arquitectura al hacer commit | `0` errores Ruff, `0` secretos Gitleaks, `0` contratos rotos | **Hard** | Autor | `pre-commit` (E12a, E12b) | Implantado |
+| **G1** | Build, pruebas, arquitectura, SAST y SCA en PR | `0` fallos pytest, `0` errores Semgrep, `0` CVE altas/críticas con fix | **Hard** | CI (GitHub Actions) | Checks `G1 · ...` en PR (E13a, E13b, E14a) | Implantado |
+| **G2** | Calidad del código nuevo | Quality gate «Sonar way» ($\ge 80\,\%$ cobertura, `0` issues nuevos) | **Hard** | CI + SonarQube Cloud | Check `G2 · SonarQube Cloud` (E13b) | Implantado |
+| **G3** | Revisión por pares | $\ge 1$ aprobación de CODEOWNERS y hilos resueltos | **Hard** | Revisor (`@sgtoartilleria`) | `CODEOWNERS` + ruleset (E14b, E14c) | Implantado |
 | **G4** | SBOM y firma | SBOM generado e imagen firmada | Hard | CI / Release | Lab 4 | Planificado |
 | **G5** | E2E y DAST | `0` fallos críticos | Hard | CI | Lab 3 | Planificado |
 | **G6** | Canary y SLO | Cumplimiento de SLO en producción | Hard | Operaciones / CI | Lab 5 | Planificado |
@@ -94,11 +94,11 @@ Seguimos una pirámide de pruebas:
 
 | Métrica | Línea base (`v0.9`) | `v1.0.0` |
 |---|---|---|
-| Lines of Code (`ncloc`) | `622` | |
-| Deuda técnica / Ratio SQALE | `36 min` (`0,2 %`, **A**) | |
-| Complejidad máx. ($V(G)$) | `13` (`reservar`) | |
-| Pruebas automáticas | `0` unitarias (`1` de ejemplo) | |
-| Vulnerabilidades abiertas | `9` (`1` SQLi `BLOCKER`) | |
+| Lines of Code (`ncloc`) | `622` | `386` |
+| Deuda técnica / Ratio SQALE | `36 min` (`0,2 %`, **A**) | `0 min` (`0,0 %`, **A**, `0` *code smells*) |
+| Complejidad máx. ($V(G)$) | `13` (`reservar`) | `8` (`validar_solicitud`, $\le 10$) |
+| Pruebas automáticas | `0` unitarias (`1` de ejemplo) | `42` (`31` car. + `11` unit.; `99,3 %` cob.) |
+| Vulnerabilidades abiertas | `9` (`1` SQLi `BLOCKER`) | `1` (`0` SQLi, `0` CVE altas) |
 
 ## 13. Riesgos  ·  Lab 2
 

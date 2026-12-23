@@ -1,0 +1,9 @@
+== EVIDENCIA E14b · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=test/prueba-g3 · commit=ad032b6 · hora=2026-12-23T11:42:54Z
+== QUÉ DEMUESTRA: G3: la fusión sin aprobación se rechaza
+== ORDEN: gh pr merge 28 --squash
+
+X Pull request #28 is not mergeable: the base branch policy prohibits the merge.
+To have the pull request merged after all the requirements have been met, add the `--auto` flag.
+To use administrator privileges to immediately merge the pull request, add the `--admin` flag.
+
+== CÓDIGO DE SALIDA: 1

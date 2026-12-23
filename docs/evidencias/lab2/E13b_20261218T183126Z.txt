@@ -1,0 +1,10 @@
+== EVIDENCIA E13b · alumno=E001 · repo=AlfonsoAlcarazN/reservasalud · rama=docs/plan-acs-cierre-lab2 · commit=b475f20 · hora=2026-12-18T18:31:26Z
+== QUÉ DEMUESTRA: G1 y G2 en verde: cuatro checks superados
+== ORDEN: gh pr checks 23
+
+G1 · Build, estilo, arquitectura y pruebas	pass	38s	https://github.com/AlfonsoAlcarazN/reservasalud/actions/runs/49539567358/job/152524809639	
+G1 · SAST (Semgrep)	pass	24s	https://github.com/AlfonsoAlcarazN/reservasalud/actions/runs/49539567358/job/152524809128	
+G1 · SCA (Trivy)	pass	13s	https://github.com/AlfonsoAlcarazN/reservasalud/actions/runs/49539567358/job/152524809618	
+G2 · SonarQube Cloud (Sonar way)	pass	1m8s	https://github.com/AlfonsoAlcarazN/reservasalud/actions/runs/49539567358/job/152525254420	
+
+== CÓDIGO DE SALIDA: 0
