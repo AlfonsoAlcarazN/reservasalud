@@ -10,3 +10,5 @@ Las cifras que pide la guía se copian aquí; el anexo de evidencias las referen
 ## Sesión 3 (Partes G y H)
 
 ## Sesión 4 (Partes I y J)
+
+<!-- prueba G3 -->
